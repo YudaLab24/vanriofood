@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Va&Rio Food - Masakan Kudapan Rumahan</title>
+    <meta name="description" content="Va&Rio Food - Masakan Kudapan Rumahan Jawa">
+    <title>Va&Rio Food - Masakan & Kudapan Rumahan</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -14,133 +15,173 @@
                         'terracotta': '#9a3412',
                         'amber': '#d97706',
                         'emerald': '#16a34a',
-                        'cream': '#fffbeb'
+                        'cream': '#fffbeb',
+                        'shadow-warm': 'rgba(0, 0, 0, 0.15)'
                     },
                     backgroundImage: {
-                        'hero-gradient': 'linear-gradient(rgba(41, 21, 10, 0.78), rgba(69, 26, 3, 0.85))'
+                        'hero-gradient': 'linear-gradient(rgba(41, 21, 10, 0.78), rgba(69, 26, 3, 0.85))',
+                        'card-gradient': 'linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%)'
+                    },
+                    fontFamily: {
+                        'jakarta': ['"Poppins"', 'system-ui', 'sans-serif']
                     }
                 }
             }
         }
     </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    </style>
 </head>
-<body class="bg-cream text-teak font-sans">
-    <!-- Hero Section with Wooden Dining Image -->
-    <section class="relative h-screen bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1920&q=80');">
+<body class="bg-cream text-teak font-sans antialiased">
+    <!-- Hero Section - Warm Javanese Dining -->
+    <section class="relative h-screen bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1920&q=80'); background-attachment: fixed;">
         <div class="absolute inset-0 bg-hero-gradient"></div>
-        <div class="relative z-10 flex flex-col items-center justify-center h-full px-4 text-center text-white">
-            <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">Va&Rio Food</h1>
-            <h2 class="text-2xl md:text-3xl font-medium mb-6 drop-shadow-md">Masakan & Kudapan Rumahan — Hangat dari Dapur Keluarga</h2>
-            <div class="bg-amber-500 text-navy font-bold px-6 py-3 rounded-full shadow-lg mb-8">
+        <div class="relative z-10 flex flex-col items-center justify-center h-full px-4 text-center text-white max-w-2xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg font-jakarta">Va&amp;Rio Food</h1>
+            <h2 class="text-2xl md:text-3xl font-medium mb-6 drop-shadow-md font-jakarta">
+                Masakan &amp; Kudapan Rumahan<br>
+                <span class="text-amber-300">Hangat dari Dapur Keluarga</span>
+            </h2>
+            <div class="bg-amber-500 text-slate-900 font-bold px-6 py-3 rounded-full shadow-lg mb-8">
                 Order via WhatsApp
             </div>
-            <a href="https://wa.me/6282228522295?text=Hai Va& Rio, saya ingin memesan!" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-xl transition-all transform hover:scale-105">
+            <a href="https://wa.me/6282228522295?text=Hai%20Va%26%20Rio%2C%20saya%20ingin%20pesan%20sekarang%21" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-xl transition-all transform hover:scale-105 inline-block">
                 Pesan Sekarang
             </a>
         </div>
     </section>
 
     <!-- Pre-Order Banner -->
-    <section class="bg-teak text-white py-4 text-center">
-        <p class="font-medium">
-            <span class="bg-terracotta px-4 py-2 rounded-full mx-2">Sistem Pre-Order (PO) & Kuota Harian Terbatas</span>
-            • Tutup PO pukul 17.00 WIB
-        </p>
+    <section class="bg-teak text-white py-4 text-center shadow-lg">
+        <div class="max-w-3xl mx-auto">
+            <p class="font-medium">
+                <span class="bg-terracotta px-4 py-2 rounded-full mx-2 animate-pulse">Sistem Pre-Order (PO) &amp; Kuota Harian Terbatas</span>
+                • Tutup PO pukul 17.00 WIB
+            </p>
+        </div>
     </section>
 
     <!-- Menu Section -->
     <section class="py-16 px-4 bg-cream">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-center text-terracotta mb-12">Menu Hari Ini</h2>
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-terracotta mb-12 font-jakarta">Menu Kami</h2>
             
-            <div class="grid md:grid-cols-3 gap-6">
-                <!-- Item 1 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Ote-ote Udang</h3>
-                    <p class="text-slate-600 mb-3">Rennyang renyah berbumbu khas</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.500</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Ote-ote Udang" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Item 1: Ote-ote Udang -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1605438618311-7c7b77c7e6d0?auto=format&fit=crop&w=400&q=80" alt="Ote-ote Udang" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Ote-ote Udang</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Rennyang renyah berbumbu khas yang gurih dan sedap</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.500</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Ote-ote%20Udang" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 2 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Sosis Solo</h3>
-                    <p class="text-slate-600 mb-3">Sosis khas Solo dengan bumbu rempah</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.500</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Sosis Solo" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 2: Sosis Solo -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1586194339774-8a2f6b3d0c3e?auto=format&fit=crop&w=400&q=80" alt="Sosis Solo" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Sosis Solo</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Sosis khas Solo dengan bumbu rempah tradisional yang autentik</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.500</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Sosis%20Solo" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 3 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Dadar Gulung Gula Kelapa</h3>
-                    <p class="text-slate-600 mb-3">Kue tradisional gula merah kelapa murni</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.000</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Dadar Gulung Gula Kelapa" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 3: Dadar Gulung Gula Kelapa -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1607710841022-8e15c2c6e827?auto=format&fit=crop&w=400&q=80" alt="Dadar Gulung Gula Kelapa" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Dadar Gulung Gula Kelapa</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Kue tradisional dengan gula merah dan kelapa murni, manis gurih</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.000</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Dadar%20Gulung%20Gula%20Kelapa" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 4 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Dadar Gulung Pisang Coklat</h3>
-                    <p class="text-slate-600 mb-3">Isian coklat leltot dengan pisang tua</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.500</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Dadar Gulung Pisang Coklat" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 4: Dadar Gulung Pisang Coklat -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1607710841022-8e15c2c6e827?auto=format&fit=crop&w=400&q=80" alt="Dadar Gulung Pisang Coklat" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Dadar Gulung Pisang Coklat</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Isian coklat leltot dengan pisang tua yang manis dan gurih</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.500</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Dadar%20Gulung%20Pisang%20Coklat" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 5 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Putu Ayu</h3>
-                    <p class="text-slate-600 mb-3">Kue putu tradisional seribu sayur</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.000</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Putu Ayu" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 5: Putu Ayu -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1607710841022-8e15c2c6e827?auto=format&fit=crop&w=400&q=80" alt="Putu Ayu" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Putu Ayu</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Kue putu tradisional seribu sayur dengan sirup gula merah</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.000</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Putu%20Ayu" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 6 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Donat Kentang Meses Coklat</h3>
-                    <p class="text-slate-600 mb-3">Donat kenyal dengan meses coklat</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.500</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Donat Kentang Meses Coklat" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 6: Donat Kentang Meses Coklat -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1549518124-981f337c2200?auto=format&fit=crop&w=400&q=80" alt="Donat Kentang Meses Coklat" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Donat Kentang Meses Coklat</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Donat kenyal dengan meses coklat yang lezat dan renyah</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.500</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Donat%20Kentang%20Meses%20Coklat" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 7 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Donat Kentang Original</h3>
-                    <p class="text-slate-600 mb-3">Donat kenyal original tanpa rasa</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 3.500</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Donat Kentang Original" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 7: Donat Kentang Original -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1549518124-981f337c2200?auto=format&fit=crop&w=400&q=80" alt="Donat Kentang Original" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Donat Kentang Original</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Donat kenyal original tanpa rasa dengan tekstur khas</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 3.500</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Donat%20Kentang%20Original" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 8 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition">
-                    <h3 class="text-xl font-bold text-teak mb-2">Tape Ketan Pandan</h3>
-                    <p class="text-slate-600 mb-3">Tape ketan aroma pandan dari traditional process</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 4.000</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Tape Ketan Pandan" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 8: Tape Ketan Pandan -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1607710841022-8e15c2c6e827?auto=format&fit=crop&w=400&q=80" alt="Tape Ketan Pandan" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Tape Ketan Pandan</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Tape ketan aroma pandan dari proses tradisional yang fermentasi sempurna</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 4.000</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Tape%20Ketan%20Pandan" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
                 
-                <!-- Item 9 -->
-                <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition md:col-span-2">
-                    <h3 class="text-xl font-bold text-teak mb-2">Nugget Ayam Bebas Pengenyal & Pengawet</h3>
-                    <p class="text-slate-600 mb-3">Nugget ayam utuh bebas pengenyal & pengawet - sehat dan halal</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-amber-600 font-bold">Rp 20.000</span>
-                        <a href="https://wa.me/6282228522295?text=Saya ingin pesan Nugget Ayam Bebas Pengenyal & Pengawet" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                <!-- Item 9: Nugget Ayam -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow md:col-span-2">
+                    <img src="https://images.unsplash.com/photo-1607710841022-8e15c2c6e827?auto=format&fit=crop&w=800&q=80" alt="Nugget Ayam" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-teak mb-2">Nugget Ayam Bebas Pengenyal &amp; Pengawet</h3>
+                        <p class="text-slate-600 mb-4 text-sm">Nugget ayam utuh bebas pengenyal &amp; pengawet - sehat dan halal</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-600 font-bold text-lg">Rp 20.000</span>
+                            <a href="https://wa.me/6282228522295?text=Saya%20ingin%20pesan%20Nugget%20Ayam%20Bebas%20Pengenyal%20&%20Pengawet" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-full text-sm">Pesan</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -151,18 +192,26 @@
     <!-- EDIT CONTACT & LOCATION -->
     <section class="bg-teak text-white py-16 px-4">
         <div class="max-w-2xl mx-auto text-center">
-            <h2 class="text-2xl font-bold mb-6">Hubungi Kami</h2>
+            <h2 class="text-2xl font-bold mb-6 font-jakarta">Hubungi Kami</h2>
             <div class="bg-terracotta bg-opacity-20 p-6 rounded-xl mb-8">
-                <p class="text-lg mb-2"><strong>WhatsApp:</strong> <a href="https://wa.me/6282228522295" class="underline hover:text-amber-400">6282228522295</a></p>
-                <p class="text-amber-300">Location: Citra Harmoni, Sidoarjo (Pengiriman Kurir Instan / Ambil di Rumah)</p>
+                <p class="text-lg mb-2"><strong>WhatsApp:</strong> <a href="https://wa.me/6282228522295" class="underline decoration-amber-300 hover:decoration-amber-200">62 822 2852 2295</a></p>
+                <p class="text-amber-300">Lokasi: Citra Harmoni, Sidoarjo (Pengiriman Kurir Instan / Ambil di Rumah)</p>
             </div>
-            <a href="https://wa.me/6282228522295?text=Hai Va& Rio, saya ada pertanyaan" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-xl transition">Hubungi via WhatsApp</a>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/6282228522295?text=Hai%20Va%26%20Rio%2C%20saya%20ada%20pertanyaan" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-xl transition-all transform hover:scale-105">
+                    Tanya via WhatsApp
+                </a>
+                <button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-4 rounded-full text-lg shadow-xl transition transform hover:scale-105">
+                    Kembali Ke Atas
+                </button>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="bg-teak text-slate-300 py-6 text-center">
-        <p>&copy; 2024 Va&Rio Food. Semua hak dilindungi.</p>
+        <p class="text-sm">&copy; 2024 Va&amp;Rio Food. Semua hak dilindungi.</p>
+        <p class="text-xs text-amber-400 mt-1">Made with love in Jawa</p>
     </footer>
 </body>
 </html>
